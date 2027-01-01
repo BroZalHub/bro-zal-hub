@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101d2a">
+<meta name="description" content="BRO ZAL Hub — automotif, alat digital percuma, teknologi dan kehidupan.">
+<title>BRO ZAL Hub — My Life. My Style.</title>
+<style>
+:root{--navy:#101d2a;--navy2:#172a3b;--gold:#d9b56d;--ink:#17212b;--muted:#667482;--paper:#f4f6f8;--white:#fff;--line:#e4e9ee;--green:#177d58}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 32px));margin:auto}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:5;border-bottom:1px solid #ffffff18}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:1.5px;font-size:1.15rem}.brand span{color:var(--gold)}nav{display:flex;gap:22px;font-size:.9rem;color:#d8e0e7}nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(125deg,#101d2a 0%,#1c3448 68%,#344b5a 100%);color:white;padding:76px 0 68px;overflow:hidden;position:relative}
+.hero:after{content:"BZ";position:absolute;right:5%;top:-55px;font-size:22rem;font-weight:950;color:#ffffff08;line-height:1}
+.hero-inner{position:relative;z-index:1;max-width:690px}.eyebrow{color:var(--gold);font-size:.78rem;letter-spacing:2px;font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.04;letter-spacing:-2px;margin:14px 0}.hero p{color:#d5dee6;max-width:570px;font-size:1.05rem}
+.tagline{font-weight:750;color:var(--gold);margin:22px 0 28px}.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:10px;padding:12px 18px;font-weight:800;cursor:pointer;background:var(--gold);color:#17212b}.btn.secondary{background:#ffffff14;color:white;border:1px solid #ffffff38;margin-left:8px}
+section{padding:54px 0}.section-head{margin-bottom:24px}.section-head small{color:var(--green);font-weight:850;letter-spacing:1.5px;text-transform:uppercase}.section-head h2{font-size:clamp(1.7rem,4vw,2.3rem);margin:5px 0}.section-head p{margin:0;color:var(--muted);max-width:650px}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 8px 26px #17212b08}.tool{grid-column:span 7}.side{grid-column:span 5}.full{grid-column:span 12}
+.card h3{margin:0 0 8px;font-size:1.25rem}.muted{color:var(--muted);font-size:.94rem}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+label{display:block;font-size:.85rem;font-weight:750;margin-bottom:6px}input,select{width:100%;border:1px solid #d8e0e7;border-radius:10px;padding:12px 13px;font:inherit;background:#fff;color:var(--ink)}input:focus,select:focus{outline:3px solid #d9b56d55;border-color:#c49a4d}
+.result{margin-top:18px;padding:18px;border-radius:14px;background:var(--navy);color:white}.result .big{font-size:2rem;font-weight:900;color:var(--gold);line-height:1.2}.result small{color:#cbd5df}.result-row{display:flex;justify-content:space-between;gap:12px;padding-top:10px;margin-top:10px;border-top:1px solid #ffffff24}
+.note{font-size:.82rem;color:var(--muted);margin-top:12px}
+.feature{grid-column:span 4;min-height:185px}.icon{font-size:1.6rem;margin-bottom:12px}.feature p{color:var(--muted);font-size:.92rem}
+.coming{display:inline-block;border-radius:99px;background:#fff4dc;color:#87621e;padding:4px 9px;font-size:.72rem;font-weight:800;margin-top:8px}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.product{border:1px dashed #cbd5df;border-radius:14px;padding:18px;background:#fbfcfd}.product b{display:block;margin-bottom:6px}
+.cta{background:var(--navy2);color:white;border-radius:20px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:20px}.cta p{color:#d2dce5;margin-bottom:0}
+footer{background:var(--navy);color:#d5dee6;padding:30px 0;font-size:.88rem}.footer-row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.gold{color:var(--gold)}
+@media(max-width:760px){nav{gap:12px;font-size:.78rem}.nav{height:auto;min-height:64px;flex-wrap:wrap;padding:12px 0}.hero{padding:58px 0}.hero:after{font-size:13rem;right:-20px;top:10px}.tool,.side{grid-column:span 12}.feature{grid-column:span 6}.product-grid{grid-template-columns:1fr}.cta{align-items:flex-start;flex-direction:column}}
+@media(max-width:430px){nav{width:100%;justify-content:space-between;order:2}.fields{grid-template-columns:1fr}.feature{grid-column:span 12}.btn.secondary{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#">BRO <span>ZAL</span></a>
+  <nav aria-label="Navigasi utama">
+   <a href="#tools">Tools</a><a href="#automotif">Automotif</a><a href="#pilihan">Pilihan</a><a href="#tentang">Tentang</a>
+  </nav>
+ </div>
+</header>
+<main>
+ <section class="hero">
+  <div class="wrap hero-inner">
+   <div class="eyebrow">Digital Hub · Malaysia</div>
+   <h1>MY LIFE.<br><span class="gold">MY STYLE.</span></h1>
+   <p>Ruang digital untuk automotif, teknologi, alat percuma dan perkara menarik dalam kehidupan seharian.</p>
+   <div class="tagline">Hidup ini bermakna, biarpun tak sempurna.</div>
+   <a class="btn" href="#tools">Cuba tools percuma</a>
+   <a class="btn secondary" href="#automotif">Terokai BRO ZAL</a>
+  </div>
+ </section>
+
+ <section id="tools">
+  <div class="wrap">
+   <div class="section-head"><small>Alat digital percuma</small><h2>Tools BRO ZAL</h2><p>Mulakan dengan kalkulator kos minyak. Masukkan jarak perjalanan dan penggunaan minyak kenderaan untuk anggaran kos.</p></div>
+   <div class="grid">
+    <div class="card tool">
+     <h3>⛽ Kalkulator Kos Minyak</h3>
+     <p class="muted">Anggaran kos petrol untuk perjalanan anda. Semua kiraan dibuat terus dalam peranti anda.</p>
+     <div class="fields">
+      <div><label for="distance">Jarak perjalanan (km)</label><input id="distance" type="number" min="0" step="1" value="100" inputmode="decimal"></div>
+      <div><label for="consumption">Penggunaan minyak (L/100 km)</label><input id="consumption" type="number" min="0.1" step="0.1" value="6.5" inputmode="decimal"></div>
+      <div><label for="price">Harga petrol (RM/liter)</label><input id="price" type="number" min="0" step="0.01" value="2.05" inputmode="decimal"></div>
+      <div><label for="trip">Jenis perjalanan</label><select id="trip"><option value="1">Sehala</option><option value="2">Pergi dan balik</option></select></div>
+     </div>
+     <button class="btn" id="calculate" type="button">Kira kos perjalanan</button>
+     <div class="result" aria-live="polite">
+      <small>Anggaran kos petrol</small><div class="big" id="cost">RM 13.33</div>
+      <div class="result-row"><span>Jumlah jarak</span><b id="totalDistance">100 km</b></div>
+      <div class="result-row"><span>Anggaran petrol digunakan</span><b id="litres">6.50 liter</b></div>
+     </div>
+     <p class="note">Nota: Ini anggaran berdasarkan angka yang anda masukkan. Penggunaan sebenar bergantung pada trafik, keadaan kenderaan, muatan dan gaya pemanduan. Harga petrol boleh berubah; sila masukkan harga semasa.</p>
+    </div>
+    <div class="card side">
+     <h3>Bagaimana nak guna?</h3>
+     <p class="muted">1. Masukkan jarak perjalanan dalam kilometer.</p>
+     <p class="muted">2. Masukkan kadar penggunaan minyak kenderaan anda.</p>
+     <p class="muted">3. Masukkan harga petrol seliter.</p>
+     <p class="muted">4. Pilih sehala atau pergi dan balik, kemudian tekan kira.</p>
+     <hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+     <h3>Tip BRO ZAL</h3>
+     <p class="muted">Simpan rekod penggunaan minyak beberapa kali mengisi petrol. Purata daripada perjalanan sebenar biasanya lebih berguna berbanding angka anggaran umum.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="automotif" style="background:#eaf0f4">
+  <div class="wrap">
+   <div class="section-head"><small>Terokai</small><h2>Automotif & kehidupan</h2><p>Kandungan ringkas yang dekat dengan kehidupan seharian.</p></div>
+   <div class="grid">
+    <article class="card feature"><div class="icon">🚘</div><h3>Dunia Automotif</h3><p>Info kereta, perkembangan Proton, tips penjagaan dan pengalaman pemilik.</p><span class="coming">Kandungan akan datang</span></article>
+    <article class="card feature"><div class="icon">💡</div><h3>Teknologi & AI</h3><p>Alat digital, AI dan idea mudah untuk kegunaan harian.</p><span class="coming">Kandungan akan datang</span></article>
+    <article class="card feature"><div class="icon">☝🏻</div><h3>My Life, My Style</h3><p>Pandangan, cerita dan perkara kecil yang memberi makna dalam kehidupan.</p><span class="coming">Kandungan akan datang</span></article>
+   </div>
+  </div>
+ </section>
+
+ <section id="pilihan">
+  <div class="wrap">
+   <div class="section-head"><small>Pilihan BRO ZAL</small><h2>Produk & aksesori pilihan</h2><p>Ruang untuk cadangan produk yang berguna. Pautan affiliate akan ditambah selepas produk dan pautan sebenar disahkan.</p></div>
+   <div class="product-grid">
+    <div class="product"><b>🚗 Aksesori kereta</b><span class="muted">Pilihan praktikal untuk kegunaan harian.</span></div>
+    <div class="product"><b>📱 Gadget & teknologi</b><span class="muted">Peralatan yang memudahkan urusan.</span></div>
+    <div class="product"><b>🏠 Barangan harian</b><span class="muted">Produk menarik dengan nilai yang berbaloi.</span></div>
+   </div>
+   <p class="note">Pendedahan: Sesetengah pautan produk yang akan dipaparkan mungkin merupakan pautan affiliate. BRO ZAL boleh menerima komisen jika pembelian yang layak dibuat melalui pautan tersebut, tanpa kos tambahan kepada pembeli.</p>
+  </div>
+ </section>
+
+ <section id="tentang">
+  <div class="wrap">
+   <div class="cta"><div><div class="eyebrow">Kenali BRO ZAL</div><h2 style="margin:6px 0">Satu ruang. Banyak cerita.</h2><p>Ikuti perjalanan BRO ZAL untuk lebih banyak kandungan automotif, teknologi dan kehidupan.</p></div><a class="btn" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook BRO ZAL</a></div>
+   <p class="note">Pautan media sosial di atas ialah pautan umum sementara. Gantikan dengan URL profil rasmi BRO ZAL sebelum laman diterbitkan.</p>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap footer-row"><div><b>BRO <span class="gold">ZAL</span> HUB</b><br>My Life☝🏻 My Style🤙🏻</div><div>© <span id="year"></span> BRO ZAL. Dibina dengan semangat RM0.</div></div></footer>
+<script>
+const $ = id => document.getElementById(id);
+function calculate(){
+ const d = Number($('distance').value), c = Number($('consumption').value), p = Number($('price').value), t = Number($('trip').value);
+ if(!Number.isFinite(d)||!Number.isFinite(c)||!Number.isFinite(p)||d<0||c<=0||p<0){
+  $('cost').textContent='Semak input';$('totalDistance').textContent='—';$('litres').textContent='—';return;
+ }
+ const km=d*t, litres=km*c/100, cost=litres*p;
+ $('cost').textContent='RM '+cost.toLocaleString('ms-MY',{minimumFractionDigits:2,maximumFractionDigits:2});
+ $('totalDistance').textContent=km.toLocaleString('ms-MY',{maximumFractionDigits:1})+' km';
+ $('litres').textContent=litres.toLocaleString('ms-MY',{minimumFractionDigits:2,maximumFractionDigits:2})+' liter';
+}
+$('calculate').addEventListener('click',calculate);
+['distance','consumption','price','trip'].forEach(id=>$(id).addEventListener('input',calculate));
+$('year').textContent=new Date().getFullYear();calculate();
+</script>
+</body>
+</html>
